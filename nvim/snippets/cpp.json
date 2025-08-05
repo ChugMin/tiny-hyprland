@@ -1,0 +1,36 @@
+{
+  "Competitive Programming Template": {
+    "prefix": "cp",
+    "body": [
+      "#include <bits/stdc++.h>",
+      "#define ___mridmtoji___ signed main()",
+      "",
+      "using namespace std;",
+      "",
+      "const int MAXN = 1e6 + 7;",
+      "",
+      "",
+      "void inputs()",
+      "{",
+      "\t$1",
+      "}",
+      "",
+      "void solve()",
+      "{",
+      "\t$2",
+      "}",
+      "",
+      "___mridmtoji___",
+      "{",
+      "\tios_base::sync_with_stdio(false);",
+      "\tcin.tie(nullptr); cout.tie(nullptr);",
+      "\t",
+      "\tinputs();",
+      "\tsolve();",
+      "",
+      "\treturn 0;",
+      "}"
+    ],
+    "description": "CP template"
+  }
+}
